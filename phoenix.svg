@@ -1,0 +1,28 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="phoenixGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F7931E;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Phoenix body -->
+  <path d="M16 2C12 2 8 4 6 8C4 12 6 16 10 18C8 20 8 24 12 26C16 28 20 26 22 22C24 18 22 14 18 12C20 10 20 6 16 2Z" fill="url(#phoenixGradient)"/>
+  
+  <!-- Phoenix wing -->
+  <path d="M8 10C6 8 4 10 4 12C4 14 6 16 8 14C10 12 10 10 8 10Z" fill="url(#phoenixGradient)" opacity="0.8"/>
+  
+  <!-- Phoenix tail feathers -->
+  <path d="M20 20C22 18 24 20 26 22C28 24 26 26 24 24C22 22 20 22 20 20Z" fill="url(#phoenixGradient)" opacity="0.8"/>
+  
+  <!-- Phoenix head crest -->
+  <path d="M14 4C12 2 10 4 12 6C14 8 16 6 14 4Z" fill="url(#phoenixGradient)" opacity="0.9"/>
+  <path d="M18 4C20 2 22 4 20 6C18 8 16 6 18 4Z" fill="url(#phoenixGradient)" opacity="0.9"/>
+  
+  <!-- Phoenix eye -->
+  <circle cx="14" cy="8" r="1" fill="#FFFFFF"/>
+  
+  <!-- Additional flame details -->
+  <path d="M12 24C10 22 8 24 10 26C12 28 14 26 12 24Z" fill="url(#phoenixGradient)" opacity="0.7"/>
+  <path d="M20 24C22 22 24 24 22 26C20 28 18 26 20 24Z" fill="url(#phoenixGradient)" opacity="0.7"/>
+</svg>
